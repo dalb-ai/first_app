@@ -54,3 +54,18 @@
 - Asked: Proceed with the remaining implementation stages, using W12×26 and an explicitly assumed A36 grade; keep lumber checks unavailable pending species and grade.
   Changed: Added statics and load diagrams, numerical elastic deflection, bending and L/360 checks, and documented AISC-derived W12×26 values plus simplified A36 assumptions in spec.md. Lumber option is disabled until properties are defined.
   Worked: HTML parsing passed in Stage 2. This environment has no JavaScript runtime/browser, so interactive calculations and syntax could not be executed; validation remains necessary.
+- Asked: Review spec.md and index.html without coding; suggest 5–8 useful features, build difficulty, and calculation impact.
+  Changed: No code or spec changes; reviewed both files and prepared feature recommendations.
+  Worked: Yes.
+- Asked: Make improvements as needed to make the app more useful to practicing engineers and more polished.
+  Changed: Added peak-value/unit labels to plots, clearer pass/fail colors, a print/save report action, clarified reaction reporting and report contents in spec.md, and strengthened the educational-only scope note. No new design calculations were added.
+  Worked: HTML parser accepted index.html; browser rendering and JavaScript interaction were not available to verify here.
+- Asked: Explain why Git commit is unavailable.
+  Changed: Checked Git status and configuration; no commit created.
+  Worked: Found modified files are unstaged, with Git author name and email configured.
+- Asked: Review Polished_spec.md and give an opinion.
+  Changed: No spec or code changes; reviewed the polished spec for clarity, feasibility, assumptions, and consistency.
+  Worked: Yes.
+- Asked: Use Polished_spec.md to perfect the app.
+  Changed: Rebuilt index.html to follow the polished spec: 4–40 ft synced slider/number field, steel and DF-L No. 2 property tables, editable/dragged loads, selectable L/240 or L/360, synchronized plots with peak and hover readouts, reaction drawing, check ratios, lightest passing recommendation, and print view. Replaced spec.md with the active polished specification and retained an explicit educational-use limitation.
+  Worked: HTML parsed successfully. No browser/JavaScript runtime was available, so interaction and numerical validation cases still need to be checked in a browser.

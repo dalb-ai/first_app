@@ -15,10 +15,10 @@ whether the beam is strong and stiff enough.
 ## Calculations
 - Use static equilibrium: ΣFy = 0 and ΣM = 0, to find support reactions. Reactions and shear are in kips; positions and span are entered in feet; moment is in kip-ft. Use a consistent sign convention, with positive shear and sagging moment shown above the diagram axis.
 - Calculate shear V(x) and moment M(x) along the beam from the reactions and applied loads. Point loads cause jumps in shear; uniform loads change shear continuously over their loaded length. Moment is the integral of shear.
-- Calculate elastic deflection from EI·v''(x) = M(x), applying the selected support boundary conditions. Convert lengths to inches, loads to kip/in, and moments to kip-in for this calculation. Use E in ksi and I in in⁴; deflection v is in inches. Report downward deflection as positive.
+- Calculate elastic deflection from EI·v''(x) = −M(x) when downward deflection is positive and sagging moment is positive, applying the selected support boundary conditions. Convert lengths to inches, loads to kip/in, and moments to kip-in for this calculation. Use E in ksi and I in in⁴; deflection v is in inches. Report downward deflection as positive.
 - Calculate maximum bending stress as fb = |Mmax|/S, where Mmax is the maximum absolute moment in kip-in and S is the section modulus in in³. The result fb is in ksi. Pass if fb ≤ the selected material's allowable bending stress Fb, in ksi.
 - Calculate the deflection limit as L/360, with span L converted to inches. Pass if maximum absolute deflection is ≤ this limit.
-- Section properties and material values (S, I, E, and Fb) must come from the selected steel shape or lumber specification. The app must identify the property source used.
+- For the initial steel example, use W12×26 properties Ix = 204 in⁴ and Sx = 33.4 in³ from the AISC Shapes Database v16.0, and assume A36 steel with E = 29,000 ksi and Fy = 36 ksi. For this educational example only, use Fb = 0.66Fy = 23.8 ksi; this is not a complete code design check. Lumber checks remain unavailable until species and grade are selected. Identify the property source and assumptions used.
 
 ## Outputs
 - A beam view showing the beam, supports, and applied loads.
